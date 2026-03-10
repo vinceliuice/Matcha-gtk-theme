@@ -31,7 +31,7 @@ Ubuntu/Mint/Debian distros:
 
 ArchLinux:
 
-    pacman -S gtk-engine-murrine gtk-engines
+    yay -S gtk-engine-murrine gtk-engines
 
 Solus:
 
